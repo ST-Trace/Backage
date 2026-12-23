@@ -1,0 +1,18 @@
+#pragma once
+
+#include <string>
+#include <string_view>
+
+namespace backage {
+
+inline constexpr std::string_view kProjectName{"Backage"};
+inline constexpr std::string_view kVersion{"@PROJECT_VERSION@"};
+inline constexpr int kVersionMajor{@PROJECT_VERSION_MAJOR@};
+inline constexpr int kVersionMinor{@PROJECT_VERSION_MINOR@};
+inline constexpr int kVersionPatch{@PROJECT_VERSION_PATCH@};
+inline constexpr std::string_view kCppStandard{"C++26"};
+
+[[nodiscard]] std::string compiler_description();
+[[nodiscard]] std::string build_summary();
+
+}  // namespace backage

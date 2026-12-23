@@ -1,0 +1,24 @@
+[submodule "thirdparty/asio"]
+	path = thirdparty/asio
+	url = git@github.com:chriskohlhoff/asio.git
+[submodule "thirdparty/BLAKE3"]
+	path = thirdparty/BLAKE3
+	url = git@github.com:BLAKE3-team/BLAKE3.git
+[submodule "thirdparty/doctest"]
+	path = thirdparty/doctest
+	url = git@github.com:doctest/doctest.git
+[submodule "thirdparty/FTXUI"]
+	path = thirdparty/FTXUI
+	url = git@github.com:ArthurSonzogni/FTXUI.git
+[submodule "thirdparty/glaze"]
+	path = thirdparty/glaze
+	url = git@github.com:stephenberry/glaze.git
+[submodule "thirdparty/quill"]
+	path = thirdparty/quill
+	url = git@github.com:odygrd/quill.git
+[submodule "thirdparty/wasm-micro-runtime"]
+	path = thirdparty/wasm-micro-runtime
+	url = git@github.com:wasm-micro-runtime/wasm-micro-runtime.git
+[submodule "thirdparty/webview"]
+	path = thirdparty/webview
+	url = git@github.com:webview/webview.git

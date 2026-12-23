@@ -1,0 +1,46 @@
+add_executable(backage_protocol_tests TestProtocol.cpp)
+target_link_libraries(backage_protocol_tests PRIVATE backage_protocol)
+backage_apply_build_options(backage_protocol_tests)
+add_test(NAME backage.protocol COMMAND backage_protocol_tests)
+
+add_executable(backage_command_line_tests TestCommandLine.cpp)
+target_link_libraries(backage_command_line_tests PRIVATE backage_core)
+backage_apply_build_options(backage_command_line_tests)
+add_test(NAME backage.command_line COMMAND backage_command_line_tests)
+
+add_executable(backage_client_core_tests TestClientCore.cpp)
+target_link_libraries(backage_client_core_tests PRIVATE Backage::ClientCore)
+backage_apply_build_options(backage_client_core_tests)
+add_test(NAME backage.client_core COMMAND backage_client_core_tests)
+
+add_executable(backage_net_tests TestNet.cpp)
+target_link_libraries(backage_net_tests PRIVATE Backage::Net)
+backage_apply_build_options(backage_net_tests)
+add_test(NAME backage.net COMMAND backage_net_tests)
+
+add_executable(backage_discovery_tests TestDiscovery.cpp)
+target_link_libraries(backage_discovery_tests PRIVATE
+    Backage::Discovery
+    Backage::Doctest
+)
+backage_apply_build_options(backage_discovery_tests)
+add_test(NAME backage.discovery COMMAND backage_discovery_tests)
+
+add_executable(backage_blake3_tests TestBlake3.cpp)
+target_link_libraries(backage_blake3_tests PRIVATE Backage::BLAKE3)
+backage_apply_build_options(backage_blake3_tests)
+add_test(NAME backage.blake3 COMMAND backage_blake3_tests)
+
+add_executable(backage_transfer_tests TestFileTransfer.cpp)
+target_link_libraries(backage_transfer_tests PRIVATE Backage::Transfer)
+backage_apply_build_options(backage_transfer_tests)
+add_test(NAME backage.transfer COMMAND backage_transfer_tests)
+
+add_executable(backage_directory_transfer_tests TestDirectoryTransfer.cpp)
+target_link_libraries(backage_directory_transfer_tests PRIVATE
+    Backage::Transfer
+)
+backage_apply_build_options(backage_directory_transfer_tests)
+add_test(NAME backage.directory_transfer
+    COMMAND backage_directory_transfer_tests
+)
